@@ -196,3 +196,8 @@ cython_debug/
 # Ignore all local history of files
 .history
 .ionide
+
+### Hiding AoC input.txt I may have added by accident
+input
+input.txt
+

@@ -1,0 +1,19 @@
+######
+#.##.#
+#.##.#
+
+
+###
+#.#
+####
+.###
+.#.#
+
+
+DDD.AAAFFE.E
+DBBBAAFFFEEE
+DDDBAAFFCECE
+.BBB....CCC.
+........C.C.
+
+12x5: 1 0 1 0 2 2
